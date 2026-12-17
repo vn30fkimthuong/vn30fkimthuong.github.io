@@ -25,6 +25,12 @@
     <lastmod>2026-11-25</lastmod>
   </url>
 
+  <!--- trang kiến thức giao dịch -->
+  <url>
+    <loc>https://vn30fkimthuong.github.io/kien-thuc-giao-dich.html</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>  
+
   <!--- trang tải ứng dụng -->
   <url>
     <loc>https://vn30fkimthuong.github.io/tai-ung-dung.html</loc>
@@ -84,5 +90,11 @@
     <loc>https://vn30fkimthuong.github.io/bai-viet/tin-tuc/vndirect-len-ke-hoach-dau-tu-tai-vifc.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>          
+
+  <!--- bài viết 10 -->
+  <url>
+    <loc>https://vn30fkimthuong.github.io/bai-viet/kien-thuc/cach-choi-phai-sinh-vn30.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>  
 
 </urlset>
